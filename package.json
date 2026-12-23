@@ -1,8 +1,8 @@
 {
-  "name": "dream",
+  "name": "avora",
   "version": "1.0.0",
   "private": true,
-  "description": "DREAM - fitness and nutrition tracker",
+  "description": "AVORA - fitness and nutrition tracker",
   "dependencies": {
     "@capacitor/android": "6.2.1",
     "@capacitor/cli": "6.2.1",
